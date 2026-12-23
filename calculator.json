@@ -1,0 +1,46 @@
+{
+  "model": {
+    "name": "J300",
+    "size": "3000×2000×1900 мм",
+    "price": 1495000,
+    "included": [
+      "кухня с мойкой",
+      "санузел с душем",
+      "аккумулятор 100 А·ч",
+      "инвертор 1500 Вт",
+      "2 солнечные панели",
+      "отопитель 2 кВт",
+      "бак 50 л с подогревом"
+    ]
+  },
+  "colors": [
+    { "id": "white", "name": "Белый", "hex": "#F3F5F6", "price": 0 },
+    { "id": "ivory", "name": "Слоновая кость", "hex": "#EADFC6", "price": 0 },
+    { "id": "sand", "name": "Песочный", "hex": "#C6AB7E", "price": 0 },
+    { "id": "grey", "name": "Серый", "hex": "#A9B4B9", "price": 0 },
+    { "id": "sky", "name": "Голубой", "hex": "#83AEC9", "price": 0 },
+    { "id": "sea", "name": "Морская волна", "hex": "#1F6570", "price": 0 },
+    { "id": "olive", "name": "Олива", "hex": "#6E7651", "price": 0 },
+    { "id": "orange", "name": "Оранжевый", "hex": "#E9741C", "price": 0 }
+  ],
+  "finishes": [
+    { "id": "grey-oil", "name": "Серое масло", "hex": "#A8A69C", "price": 0 },
+    { "id": "walnut", "name": "Орех", "hex": "#8E5C38", "price": 0 },
+    { "id": "wenge", "name": "Венге", "hex": "#46302A", "price": 0 }
+  ],
+  "options": [
+    { "id": "rack", "place": "out", "name": "Багажник на крышу", "text": "Для велосипедов и лыж", "price": 50000, "example": true },
+    { "id": "ladder", "place": "out", "name": "Лестница", "text": "Сбоку, до самой крыши", "price": 20000, "example": true },
+    { "id": "step", "place": "out", "name": "Складная ступень", "text": "Выдвигается под дверью", "price": 10000, "example": true },
+    { "id": "cans", "place": "out", "name": "Экспедиционные канистры", "text": "Две на задней стенке", "price": 15000, "example": true },
+    { "id": "climate", "place": "out", "name": "Климат", "text": "Кондиционер на крыше", "price": 100000, "example": true },
+    { "id": "chassis", "place": "out", "name": "Шасси из нержавейки", "text": "Вместо чёрного металла", "price": 150000, "example": true },
+    { "id": "audio", "place": "in", "name": "Акустика и видео", "text": "Колонки и экран у кровати", "price": 40000, "example": true },
+    { "id": "cabinets", "place": "in", "name": "Индивидуальные шкафы", "text": "Навесные, над кроватью", "price": 60000, "example": true },
+    { "id": "tank", "place": "in", "name": "Бак для серой воды", "text": "Душевой поддон с баком от 65 л", "price": 32000, "example": false }
+  ],
+  "start": { "color": "white", "finish": "grey-oil", "options": [] },
+  "exampleTag": "цена для примера",
+  "siteTag": "цена с сайта",
+  "totalNote": "Часть цен условная. Впишете свои, и сумма станет точной"
+}
